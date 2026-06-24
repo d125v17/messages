@@ -1,0 +1,7 @@
+.env
+node_modules
+.nest
+back-end/dist
+front-end/node_modules
+front-end/dist
+front-end/.next
